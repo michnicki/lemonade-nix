@@ -11,13 +11,13 @@
       let
         pkgs = nixpkgs.legacyPackages.${system};
 
-        version = "2026.48.3";
+        version = "2026.49.0";
 
         lemonade-src = pkgs.fetchFromGitHub {
           owner = "lemonade-sdk";
           repo = "lemonade";
           rev = "v${version}";
-          hash = "sha256-nOdVu7VU+ba0OK/ksoDAHeWB6B09A/3NbOpBosuAHdA=";
+          hash = "sha256-zXTLeQv8QzGQbcR+fU1Ic+jwAOvSJOOvnY688rrTkvw=";
         };
 
         # cpp-httplib is not packaged in nixpkgs; pre-fetch for FetchContent.
@@ -70,7 +70,7 @@
           # real one from the error output, then replace it below.
           outputHashAlgo = "sha256";
           outputHashMode = "recursive";
-          outputHash = "sha256-wwhgE3c1YDjB4BSLScUbGJRHQr1nIVjcnDfT/kyki1g=";
+          outputHash = "sha256-IWvcbzVOspQaqxpP1h2pZ/A5hhf8udNqzWylCIcPiOc=";
 
           dontStrip = true;
           dontFixup = true;
