@@ -11,13 +11,13 @@
       let
         pkgs = nixpkgs.legacyPackages.${system};
 
-        version = "2026.50.7";
+        version = "2026.50.10";
 
         lemonade-src = pkgs.fetchFromGitHub {
           owner = "lemonade-sdk";
           repo = "lemonade";
           rev = "v${version}";
-          hash = "sha256-6agYjtAaXvQZZBP6I6/4NcOEbOfBXaBqJ4CTQanZFnc=";
+          hash = "sha256-FQ8tUIwNZgSli62EIuy/zCYmbz3TocDjgv2jncv6b6E=";
         };
 
         # cpp-httplib is not packaged in nixpkgs; pre-fetch for FetchContent.
